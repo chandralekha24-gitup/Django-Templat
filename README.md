@@ -1,4 +1,4 @@
-
+Description – Django Templates
 
 The Django Templates project was successfully created and executed. The output displays a well-designed blog webpage with multiple posts using Django's template system.
 
